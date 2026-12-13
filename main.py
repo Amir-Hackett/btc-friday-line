@@ -6,8 +6,8 @@ byte-identical on every run.
 import os
 
 LINE = (
-    "BTC $49,400 on Fri Dec 18: spot ETFs took $571M last week, "
-    "their first net inflow after six weeks and $7.78B of outflows."
+    "Bitcoin $49,400 on Friday, Dec 18: US spot ETFs took in $571M last week, "
+    "ending a six-week, $7.78B outflow streak."
 )
 
 
